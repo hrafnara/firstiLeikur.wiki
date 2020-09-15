@@ -29,3 +29,5 @@ Hierarchy
 
 Inspector
 	leifir þér að sjá variables á assetum og.s.fr
+
+Leikur: https://www.youtube.com/watch?v=pJUeVVuwu4I
